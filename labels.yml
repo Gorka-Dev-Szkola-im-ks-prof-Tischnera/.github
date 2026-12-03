@@ -1,0 +1,77 @@
+# Wspólny zestaw etykiet dla wszystkich repozytoriów organizacji Górka Dev.
+# Zastosuj go skryptem: scripts/sync-labels.sh (wymaga gh CLI).
+# Skrypt tylko tworzy i aktualizuje etykiety, niczego nie usuwa.
+#
+# Kolor: 6 znaków hex bez "#".
+# Pole "from" (opcjonalne): jeśli w repo jest etykieta o tej nazwie, a nie ma
+# docelowej, zostanie przemianowana (issues zachowają etykietę).
+
+# Rodzaj zgłoszenia
+- name: bug
+  color: d73a4a
+  description: Coś nie działa tak, jak powinno
+- name: feature
+  color: a2eeef
+  description: Nowa funkcja albo ulepszenie
+  from: enhancement
+- name: docs
+  color: 0075ca
+  description: Dokumentacja, README, instrukcje
+  from: documentation
+- name: security
+  color: b60205
+  description: Bezpieczeństwo (dziury zgłaszaj prywatnie, nie w issue)
+- name: design
+  color: f9a8d4
+  description: Wygląd, UX, grafiki, ikony
+- name: question
+  color: d876e3
+  description: Pytanie (lepiej zadać je w Dyskusjach)
+
+# Dla nowych osób
+- name: good first issue
+  color: 7057ff
+  description: Dobre na pierwszy PR, małe i dobrze opisane
+- name: help wanted
+  color: 008672
+  description: Opiekunowie chętnie przyjmą pomoc
+
+# Stan
+- name: needs-triage
+  color: fbca04
+  description: Nowe zgłoszenie, opiekun jeszcze go nie przejrzał
+- name: wontfix
+  color: ffffff
+  description: Nie będziemy tego robić (powód w komentarzu)
+- name: duplicate
+  color: cfd3d7
+  description: To samo zgłoszenie już istnieje
+- name: invalid
+  color: e4e669
+  description: Nieprawidłowe albo niekompletne zgłoszenie
+- name: blocked
+  color: 5c4400
+  description: Czeka na coś innego (inne issue, decyzję, dostęp)
+
+# Obszar
+- name: frontend
+  color: 1d76db
+  description: Interfejs w przeglądarce lub aplikacji
+- name: backend
+  color: 0e8a16
+  description: Serwer, API, logika po stronie serwera
+- name: database
+  color: 5319e7
+  description: Schemat bazy, migracje, zapytania
+- name: auth
+  color: c5def5
+  description: Logowanie, konta, sesje, Zaloguj przez Górka
+- name: infra
+  color: bfd4f2
+  description: Wdrożenie, hosting, Docker, domeny
+- name: ci
+  color: ededed
+  description: GitHub Actions, testy automatyczne, lint
+- name: dependencies
+  color: 0366d6
+  description: Aktualizacje zależności (Dependabot)

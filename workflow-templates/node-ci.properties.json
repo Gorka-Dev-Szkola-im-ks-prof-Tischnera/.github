@@ -1,0 +1,6 @@
+{
+  "name": "Górka Dev: Node.js CI",
+  "description": "Instalacja, lint, typecheck, testy i build przy każdym pull requeście. Dla projektów w Node.js / TypeScript.",
+  "iconName": "octicon package",
+  "categories": ["JavaScript", "TypeScript", "Node"]
+}

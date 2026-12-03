@@ -1,0 +1,34 @@
+title: "[Pokaz] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pochwal się! Nowa funkcja, którą skończyłeś, własny projekt na bazie naszego kodu, aplikacja korzystająca z logowania „Zaloguj przez Górka”, ładny zrzut ekranu z gazetki na korytarzu.
+  - type: input
+    id: co
+    attributes:
+      label: Co pokazujesz? (jednym zdaniem)
+    validations:
+      required: true
+  - type: textarea
+    id: opis
+    attributes:
+      label: Opis
+      description: Jak to działa, z czego to zrobiłeś, co było najtrudniejsze. Wrzuć zrzuty ekranu albo krótki film.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link (repo, demo, PR)
+    validations:
+      required: false
+  - type: dropdown
+    id: feedback
+    attributes:
+      label: Czy chcesz uwag do kodu?
+      options:
+        - Tak, chętnie przyjmę review
+        - Nie, tylko się chwalę
+    validations:
+      required: true

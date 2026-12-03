@@ -1,0 +1,95 @@
+name: Zgłoszenie błędu
+description: Coś nie działa tak, jak powinno. Dziury w zabezpieczeniach zgłaszaj prywatnie, nie tutaj.
+title: "[Błąd]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dzięki, że zgłaszasz błąd. Im dokładniej go opiszesz, tym szybciej ktoś go naprawi.
+
+        **Uwaga:** jeśli błąd pozwala np. wejść na cudze konto albo zobaczyć cudze dane, **nie** zgłaszaj go tutaj. Użyj zakładki **Security > Report a vulnerability** w tym repozytorium.
+
+        Masz pytanie, a nie błąd? Zadaj je w [Dyskusjach](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions).
+  - type: textarea
+    id: opis
+    attributes:
+      label: Co się dzieje?
+      description: Opisz błąd w jednym, dwóch zdaniach.
+      placeholder: Po zgadnięciu w trybie versus wynik drugiego gracza pokazuje się jako 0.
+    validations:
+      required: true
+  - type: textarea
+    id: kroki
+    attributes:
+      label: Jak to powtórzyć?
+      description: Kroki, po których błąd się pojawia. Jeśli nie zawsze, napisz jak często.
+      placeholder: |
+        1. Wejdź na ...
+        2. Kliknij ...
+        3. Zobacz ...
+    validations:
+      required: true
+  - type: textarea
+    id: oczekiwane
+    attributes:
+      label: Co powinno się stać?
+    validations:
+      required: true
+  - type: dropdown
+    id: gdzie
+    attributes:
+      label: Gdzie to widzisz?
+      options:
+        - Działająca aplikacja (produkcja)
+        - Lokalnie u siebie (npm run dev / uvicorn itp.)
+        - Podgląd na GitHub Pages
+        - Nie wiem
+    validations:
+      required: true
+  - type: dropdown
+    id: czesc
+    attributes:
+      label: Której części dotyczy?
+      description: Jeśli nie wiesz, zostaw "Nie wiem".
+      options:
+        - Nie wiem
+        - Wygląd / interfejs (frontend)
+        - Serwer / API (backend)
+        - Baza danych
+        - Logowanie
+        - Instalacja / uruchamianie
+        - Dokumentacja
+    validations:
+      required: false
+  - type: input
+    id: srodowisko
+    attributes:
+      label: Urządzenie i przeglądarka / system
+      placeholder: "np. Android 15, Chrome 141 / Windows 11, Node 22"
+    validations:
+      required: false
+  - type: textarea
+    id: logi
+    attributes:
+      label: Komunikaty błędów, logi
+      description: Wklej jako tekst. Zostanie automatycznie sformatowane jako kod. Usuń z nich hasła, tokeny i adresy e-mail.
+      render: shell
+    validations:
+      required: false
+  - type: textarea
+    id: zrzuty
+    attributes:
+      label: Zrzuty ekranu
+      description: Możesz przeciągnąć tutaj obrazek. Zamaż na nim cudze dane.
+    validations:
+      required: false
+  - type: checkboxes
+    id: sprawdzone
+    attributes:
+      label: Sprawdziłem
+      options:
+        - label: Poszukałem w otwartych i zamkniętych issues, czy ktoś już tego nie zgłosił.
+          required: true
+        - label: W zgłoszeniu nie ma haseł, tokenów ani cudzych danych osobowych.
+          required: true

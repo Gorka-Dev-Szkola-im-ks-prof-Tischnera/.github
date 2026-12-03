@@ -1,0 +1,28 @@
+name: Prośba o prywatny kontakt
+description: Chcesz porozmawiać z opiekunami o czymś, czego nie da się opisać publicznie (kodeks postępowania, bezpieczeństwo).
+title: "Prośba o kontakt"
+labels: ["needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **To issue jest publiczne. Nie opisuj tutaj sprawy.** Wybierz tylko, czego dotyczy. Ktoś z opiekunów odezwie się do ciebie i umówicie się na rozmowę (np. osobiście w szkole).
+
+        Dziurę w zabezpieczeniach możesz też zgłosić od razu prywatnie: zakładka **Security > Report a vulnerability** w repozytorium, którego dotyczy.
+  - type: dropdown
+    id: temat
+    attributes:
+      label: Czego dotyczy sprawa?
+      options:
+        - Kodeks postępowania
+        - Bezpieczeństwo (nie mogę użyć Report a vulnerability)
+        - Inna sprawa prywatna
+    validations:
+      required: true
+  - type: input
+    id: kontakt
+    attributes:
+      label: Jak najłatwiej cię złapać? (opcjonalnie)
+      description: Np. klasa albo "odpowiedzcie tutaj, napiszę wtedy więcej". Nie podawaj numeru telefonu ani adresu e-mail.
+    validations:
+      required: false

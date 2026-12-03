@@ -1,0 +1,45 @@
+title: "[Pomysł] "
+labels: ["feature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tu wrzucasz pomysły: nową funkcję do istniejącego projektu albo zupełnie nowy projekt dla szkoły. Nie musi być dopracowany, od tego jest dyskusja.
+  - type: dropdown
+    id: projekt
+    attributes:
+      label: Którego projektu dotyczy?
+      options:
+        - gorkaapi (logowanie)
+        - GórkaGuesser
+        - Radio Górka
+        - Gazetka elektroniczna
+        - Górka Sklep
+        - Nowy projekt
+        - Cała organizacja
+    validations:
+      required: true
+  - type: textarea
+    id: pomysl
+    attributes:
+      label: Pomysł
+      description: Co to ma być i jaki problem rozwiązuje? Kto będzie z tego korzystał?
+    validations:
+      required: true
+  - type: textarea
+    id: jak
+    attributes:
+      label: Jak by to mogło działać?
+      description: Opcjonalnie. Szkic, kroki użytkownika, link do podobnej rzeczy gdzie indziej.
+    validations:
+      required: false
+  - type: dropdown
+    id: kto
+    attributes:
+      label: Kto by to zrobił?
+      options:
+        - Chcę to zrobić sam
+        - Chcę pomóc, szukam ludzi
+        - Tylko podrzucam pomysł
+    validations:
+      required: true

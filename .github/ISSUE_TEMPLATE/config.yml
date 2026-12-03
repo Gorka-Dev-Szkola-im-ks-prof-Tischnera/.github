@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Pytanie albo problem z uruchomieniem
+    url: https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/categories/pytania
+    about: Pytania zadawaj w Dyskusjach (kategoria Pytania), nie w issues.
+  - name: Luźny pomysł do obgadania
+    url: https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/categories/pomysly
+    about: Zanim założysz issue z propozycją, możesz omówić pomysł w Dyskusjach.
+  - name: Dziura w zabezpieczeniach
+    url: https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/SECURITY.md
+    about: Nie zgłaszaj jej publicznie. Użyj zakładki Security > Report a vulnerability w repozytorium, którego dotyczy. Tutaj jest instrukcja.

@@ -1,0 +1,80 @@
+# Szablon CI organizacji Górka Dev dla projektów w Pythonie.
+# Uruchamia: instalację, lint (ruff) i testy (pytest) przy każdym PR.
+#
+# Po dodaniu do repo sprawdź:
+#   - APP_DIR: katalog z requirements.txt (w radio-gorka-v2 to "backend")
+#   - python-version: ma się zgadzać z tym, czego używa projekt
+#   - jeśli testy potrzebują bazy danych, odkomentuj sekcję services
+#   - nazwa joba ("ci") to nazwa wymaganego testu w rulesecie: "ci"
+name: CI (Python)
+
+on:
+  pull_request:
+  push:
+    branches: [$default-branch]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-py-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  APP_DIR: .
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: ${{ env.APP_DIR }}
+
+    # Przykład dla projektów na MySQL / MariaDB (np. radio-gorka-v2).
+    # services:
+    #   db:
+    #     image: mariadb:11
+    #     env:
+    #       MARIADB_DATABASE: test
+    #       MARIADB_USER: test
+    #       MARIADB_PASSWORD: test
+    #       MARIADB_ROOT_PASSWORD: test
+    #     ports: ["3306:3306"]
+    #     options: >-
+    #       --health-cmd="healthcheck.sh --connect --innodb_initialized"
+    #       --health-interval=5s --health-timeout=5s --health-retries=20
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: ${{ env.APP_DIR }}/requirements*.txt
+
+      - name: Instalacja zależności
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install ruff pytest
+
+      - name: Lint (ruff)
+        # Na start tylko poważne błędy (składnia, niezdefiniowane nazwy).
+        # Gdy kod będzie czysty, zmień na samo "ruff check .".
+        run: ruff check . --select E9,F63,F7,F82
+
+      - name: Testy
+        run: |
+          if [ -d tests ]; then
+            pytest -q
+          else
+            echo "Brak katalogu tests/, pomijam."
+          fi
+        # env:
+        #   TEST_DB_HOST: 127.0.0.1
+        #   TEST_DB_NAME: test
+        #   TEST_DB_USER: test
+        #   TEST_DB_PASSWORD: test

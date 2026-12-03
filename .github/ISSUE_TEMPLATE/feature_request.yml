@@ -1,0 +1,60 @@
+name: Propozycja funkcji
+description: Pomysł na coś nowego albo ulepszenie czegoś, co już jest.
+title: "[Pomysł]: "
+labels: ["feature", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Masz luźny pomysł i chcesz go najpierw obgadać? Lepiej wrzuć go do [Dyskusji, kategoria Pomysły](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions). Issue zakładaj, gdy wiesz już mniej więcej, co ma powstać.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Jaki problem to rozwiązuje?
+      description: Kto ma problem i kiedy? Opisz sytuację, nie od razu rozwiązanie.
+      placeholder: DJ-e nie wiedzą, które prośby przyszły z komputera w pokoju radia, a które z telefonów.
+    validations:
+      required: true
+  - type: textarea
+    id: rozwiazanie
+    attributes:
+      label: Co proponujesz?
+      description: Jak to ma działać z punktu widzenia użytkownika.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatywy
+    attributes:
+      label: Inne rozwiązania, które rozważałeś
+    validations:
+      required: false
+  - type: dropdown
+    id: czesc
+    attributes:
+      label: Której części dotyczy?
+      options:
+        - Nie wiem
+        - Wygląd / interfejs (frontend)
+        - Serwer / API (backend)
+        - Baza danych
+        - Logowanie
+        - Dokumentacja
+    validations:
+      required: false
+  - type: dropdown
+    id: pomoc
+    attributes:
+      label: Czy chcesz to zrobić sam?
+      options:
+        - Tak, chcę to napisać
+        - Mogę pomóc, ale nie sam
+        - Nie, tylko zgłaszam pomysł
+    validations:
+      required: true
+  - type: checkboxes
+    id: sprawdzone
+    attributes:
+      label: Sprawdziłem
+      options:
+        - label: Poszukałem w issues i Dyskusjach, czy ktoś już tego nie proponował.
+          required: true

@@ -1,0 +1,44 @@
+# Gdzie szukać pomocy
+
+## Masz pytanie? Dyskusje, nie issues
+
+Wszystkie pytania zadawaj w [Dyskusjach organizacji](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions), w kategorii **Pytania**:
+
+- nie umiesz uruchomić projektu u siebie
+- nie wiesz, od czego zacząć albo jak działa jakiś fragment kodu
+- nie jesteś pewien, czy coś jest błędem, czy tak ma być
+- chcesz zapytać o Gita, forka albo pull requesta
+
+Zanim zapytasz, przeszukaj Dyskusje. Ktoś mógł mieć ten sam problem. Gdy dostaniesz odpowiedź, która pomogła, kliknij **Mark as answer**, żeby następna osoba od razu ją znalazła.
+
+Dobre pytanie zawiera: którego projektu dotyczy, co robisz (komendy), co się dzieje (cały komunikat błędu jako tekst, nie zdjęcie ekranu telefonem) i na jakim systemie pracujesz.
+
+## Kiedy issue
+
+Issue zakładaj tylko wtedy, gdy:
+
+- **na pewno** znalazłeś błąd i umiesz opisać, jak go powtórzyć (szablon „Zgłoszenie błędu”)
+- masz konkretną propozycję funkcji, przemyślaną albo już omówioną w Dyskusjach (szablon „Propozycja funkcji”)
+
+Issue z pytaniami będą zamykane z prośbą o przeniesienie do Dyskusji. To nic złego, po prostu tam łatwiej je znaleźć.
+
+## Pomysły i pokazy
+
+- Pomysł na nową funkcję albo nowy projekt dla szkoły: kategoria **Pomysły**.
+- Zrobiłeś coś na bazie naszego kodu albo chcesz pokazać postęp: kategoria **Pokaz**.
+
+## Bezpieczeństwo
+
+Dziur w zabezpieczeniach **nie** zgłaszaj ani w issues, ani w Dyskusjach. Zobacz [SECURITY.md](SECURITY.md).
+
+## Problemy z działającą aplikacją
+
+Jeśli jesteś zwykłym użytkownikiem (nie programistą) i np. nie możesz się zalogować do GórkaGuessera albo radio nie przyjmuje twojej prośby, napisz w Dyskusjach w kategorii **Pytania**, albo po prostu podejdź do kogoś z opiekunów w szkole. Nie podawaj w publicznym wpisie swojego hasła ani pełnego adresu e-mail.
+
+## Jak szybko ktoś odpowie
+
+Odpowiadają uczniowie w wolnym czasie. Zwykle w ciągu kilku dni, ale w czasie sprawdzianów, ferii i matur może to trwać dłużej. Jeśli po tygodniu nic się nie dzieje, odśwież wątek komentarzem.
+
+---
+
+**English:** Ask questions in [Discussions](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions) (category "Pytania" = Q&A), not in issues. Issues are for reproducible bugs and concrete feature proposals. Security problems go through private reporting, see [SECURITY.md](SECURITY.md).

@@ -1,0 +1,61 @@
+# Szablon CI organizacji Górka Dev dla projektów w Node.js.
+# Uruchamia: instalację, lint, sprawdzanie typów, testy i build przy każdym PR.
+# Kroki, których projekt nie ma w package.json, są pomijane (--if-present).
+#
+# Po dodaniu do repo sprawdź:
+#   - node-version: ma się zgadzać z tym, czego używa projekt (README / "engines")
+#   - jeśli package.json nie leży w katalogu głównym (np. radio-gorka-v2/frontend),
+#     ustaw APP_DIR niżej
+#   - nazwa joba ("ci") to nazwa wymaganego testu w rulesecie: "ci"
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [$default-branch]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  APP_DIR: .
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: ${{ env.APP_DIR }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: ${{ env.APP_DIR }}/package-lock.json
+
+      - name: Instalacja zależności
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint --if-present
+
+      - name: Sprawdzanie typów
+        run: npm run typecheck --if-present
+
+      - name: Testy
+        run: npm test --if-present
+
+      - name: Build
+        run: npm run build --if-present
+        # Jeśli build potrzebuje zmiennych środowiskowych, podaj tu sztuczne
+        # wartości testowe. Prawdziwych sekretów nie dawaj do CI uruchamianego na PR.
+        # env:
+        #   DATABASE_URL: postgresql://ci:ci@localhost:5432/ci

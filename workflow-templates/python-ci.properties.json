@@ -1,0 +1,6 @@
+{
+  "name": "Górka Dev: Python CI",
+  "description": "Instalacja, lint (ruff) i testy (pytest) przy każdym pull requeście. Dla backendów w Pythonie, np. FastAPI.",
+  "iconName": "octicon code",
+  "categories": ["Python"]
+}

@@ -29,7 +29,7 @@ Część aplikacji łączy się ze sobą: radio i GórkaGuesser mają opcjonalne
 
 ## Jak dołączyć
 
-1. Załóż konto na GitHubie (jeśli jeszcze nie masz) i włącz weryfikację dwuetapową (2FA). Bez 2FA nie da się być członkiem organizacji.
+1. Załóż konto na GitHubie (jeśli jeszcze nie masz) i włącz weryfikację dwuetapową (2FA). Organizacja tego wymaga: bez 2FA nie dostaniesz dostępu do niczego, co jest tylko dla członków.
 2. Przeczytaj [CONTRIBUTING.md](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/CONTRIBUTING.md) i [zasady](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/CODE_OF_CONDUCT.md).
 3. Wybierz projekt i poszukaj issue z etykietą **`good first issue`**. Napisz w komentarzu, że je bierzesz.
 4. Zrób forka, napraw, wyślij pull request. Ktoś z opiekunów projektu zrobi review.
