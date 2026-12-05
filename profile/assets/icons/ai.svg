@@ -1,9 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
-<rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0b0912"/>
-<rect x="1.5" y="1.5" width="42" height="42" rx="12" fill="#ff2ec4" stroke="#0b0912" stroke-width="2.5"/>
-<g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(-1.5 -1.5)">
-
-<path d="M21 11c.9 5.6 3.4 8.1 9 9-5.6.9-8.1 3.4-9 9-.9-5.6-3.4-8.1-9-9 5.6-.9 8.1-3.4 9-9z" fill="#fff"/>
-<path d="M28 33.5l3.2 3.2L38 29.5"/>
-</g>
+<defs><linearGradient id="s" x1="0" y1="2" x2="0" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ff2ec4"/><stop offset=".5" stop-color="#9b4dff"/><stop offset="1" stop-color="#00d4ff"/></linearGradient></defs>
+<rect x="1" y="1" width="46" height="46" rx="12" fill="#000" stroke="#34323f" stroke-width="1.5"/>
+<g transform="translate(10.2 10.2) scale(1.15)" fill="none" stroke="url(#s)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3c.8 4.6 2.6 6.4 7.2 7.2C13.6 11 11.8 12.8 11 17.4 10.2 12.8 8.4 11 3.8 10.2 8.4 9.4 10.2 7.6 11 3z"/><path d="M18.5 15.5v5.5M15.8 18.2h5.5"/></g>
 </svg>

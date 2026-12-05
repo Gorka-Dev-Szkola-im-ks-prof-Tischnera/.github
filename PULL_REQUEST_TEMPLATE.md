@@ -27,6 +27,7 @@ Closes #
 - [ ] jeśli dodałem zmienną środowiskową, opisałem ją w README / `.env.example`
 - [ ] jeśli zmieniam bazę danych, dodałem migrację
 - [ ] zaktualizowałem dokumentację, jeśli zmiana jej dotyczy
+- [ ] jeśli część kodu napisało AI: przeczytałem każdą linijkę, sprawdziłem, że działa, i skomentowałem to, co nie jest oczywiste
 
 ## Dla recenzenta
 

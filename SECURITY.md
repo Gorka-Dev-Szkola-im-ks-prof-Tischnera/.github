@@ -1,12 +1,13 @@
-# Bezpieczeństwo
+<p align="center"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/headers/security.svg" alt="Bezpieczeństwo" width="100%"></p>
 
 Nasze aplikacje działają w prawdziwej szkole i trzymają dane prawdziwych uczniów: adresy e-mail, klasy, hasła (w postaci skrótów), wyniki z gier, prośby do radia. Dlatego dziury w zabezpieczeniach traktujemy poważnie i prosimy o zgłaszanie ich prywatnie.
 
 *English version below.*
 
-## Jak zgłosić podatność
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/klodka.svg" width="28" height="28" alt="">&nbsp;Jak zgłosić podatność
 
-**Nie zakładaj publicznego issue, nie pisz o tym w Dyskusjach ani na grupie klasowej.** Publiczny opis dziury to instrukcja dla każdego, kto chce ją wykorzystać, zanim zdążymy ją załatać.
+> [!CAUTION]
+> **Nie zakładaj publicznego issue, nie pisz o tym w Dyskusjach ani na grupie klasowej.** Publiczny opis dziury to instrukcja dla każdego, kto chce ją wykorzystać, zanim zdążymy ją załatać.
 
 Zamiast tego:
 
@@ -29,7 +30,7 @@ Jeśli przycisk **Report a vulnerability** nie jest widoczny, podejdź do które
 - kroki, żeby to odtworzyć na **lokalnej** kopii projektu
 - jeśli masz pomysł na poprawkę, opisz go albo dołącz łatkę
 
-## Co się dzieje dalej
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/zegar.svg" width="28" height="28" alt="">&nbsp;Co się dzieje dalej
 
 Jesteśmy uczniami, nie firmą z dyżurem 24/7, ale:
 
@@ -39,13 +40,13 @@ Jesteśmy uczniami, nie firmą z dyżurem 24/7, ale:
 
 Jeśli przez 14 dni nikt nie odpowie, przypomnij się w zgłoszeniu albo powiedz o tym nauczycielowi, który jest właścicielem organizacji.
 
-## Co obejmuje ta polityka
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/cel.svg" width="28" height="28" alt="">&nbsp;Co obejmuje ta polityka
 
 **Tak:**
 
 - kod we wszystkich repozytoriach organizacji Górka Dev
 - działające wdrożenia tych projektów, ale tylko w zakresie opisanym niżej w „Zasadach testowania”:
-  - logowanie „Zaloguj przez Górka” (gorkaapi)
+  - logowanie „Zaloguj przez GorkaAPI” (gorkaapi)
   - GórkaGuesser
   - radiogorka.pl i jego API
   - panel admina Gazetki dostępny w szkolnej sieci
@@ -60,7 +61,7 @@ Jeśli przez 14 dni nikt nie odpowie, przypomnij się w zgłoszeniu albo powiedz
 - fizyczny dostęp do komputera z kioskiem albo do pokoju radia
 - brakujące nagłówki czy „najlepsze praktyki” bez pokazania realnego skutku. Takie rzeczy możesz zgłosić jako zwykłe issue z etykietą `security`.
 
-## Zasady testowania
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/kolba.svg" width="28" height="28" alt="">&nbsp;Zasady testowania
 
 To są systemy, z których codziennie korzystają uczniowie naszej szkoły. Dlatego:
 
@@ -70,18 +71,19 @@ To są systemy, z których codziennie korzystają uczniowie naszej szkoły. Dlat
 - Nie zmieniaj ani nie usuwaj niczego w działających systemach (wyników, próśb, ogłoszeń, kont).
 - Nie publikuj szczegółów, dopóki poprawka nie zostanie wdrożona i nie umówimy się co do ujawnienia.
 
-Jeśli działasz w dobrej wierze i trzymasz się tych zasad, nie będziemy mieć do ciebie pretensji o samo szukanie dziur. Wręcz przeciwnie, dziękujemy. Pamiętaj jednak, że my nie możemy zdecydować za szkołę ani za prawo: wejście na cudze konto albo grzebanie w prawdziwych danych to coś zupełnie innego niż zgłoszenie błędu.
+> [!NOTE]
+> Jeśli działasz w dobrej wierze i trzymasz się tych zasad, nie będziemy mieć do ciebie pretensji o samo szukanie dziur. Wręcz przeciwnie, dziękujemy. Pamiętaj jednak, że my nie możemy zdecydować za szkołę ani za prawo: wejście na cudze konto albo grzebanie w prawdziwych danych to coś zupełnie innego niż zgłoszenie błędu.
 
-## Wspierane wersje
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/tag.svg" width="28" height="28" alt="">&nbsp;Wspierane wersje
 
 Poprawki bezpieczeństwa robimy tylko na gałęzi domyślnej każdego repozytorium (`main` albo `master`). Starsze wersje i forki nie są wspierane.
 
 ---
 
-## English
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/english.svg" width="28" height="28" alt="">&nbsp;English
 
 Please report security issues **privately**: open the affected repository, go to **Security > Report a vulnerability**, and fill in the form. Do not open public issues or discussions about vulnerabilities. If you are unsure which repo is affected, use [gorkaapi](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkaapi/security/advisories/new).
 
-In scope: code in this organization's repositories, our own deployments (the "Zaloguj przez Górka" login, GórkaGuesser, radiogorka.pl, the kiosk admin panel), and leaked secrets. Out of scope: third-party services, the school's own IT systems, DoS, social engineering, physical access.
+In scope: code in this organization's repositories, our own deployments (the "Zaloguj przez GorkaAPI" login, GórkaGuesser, radiogorka.pl, the kiosk admin panel), and leaked secrets. Out of scope: third-party services, the school's own IT systems, DoS, social engineering, physical access.
 
 These are live school systems used by real students. Test against a local copy only. Do not use real accounts, do not access other people's data, do not modify anything in production. If you stumble on personal data, stop and tell us. We are students and aim to acknowledge reports within 7 days. Only the default branch of each repository gets security fixes.
