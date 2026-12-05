@@ -34,6 +34,7 @@ Jeśli repo projektu ma własny plik (np. swój `CONTRIBUTING.md`), GitHub pokaz
 <li><code>profile/assets/brand/gorkadev-logo.svg</code>: animowane logo</li>
 <li><code>profile/assets/brand/gorkadev-logo.gif</code>: to samo jako GIF (np. na Discorda)</li>
 <li><code>profile/assets/brand/gorkadev-avatar-512.png</code>: avatar organizacji</li>
+<li><code>profile/assets/brand/gorkadev-logo-text-line.svg</code> i <code>gorkadev-logo-text-stacked.svg</code> (plus PNG): logo z napisem GORKA DEV na górze, w jednej linii albo w dwóch</li>
 <li><code>profile/assets/brand/gorkadev-wordmark.svg</code>: napis GORKA DEV (przezroczysty, na ciemne tło), <code>gorkadev-wordmark-black.svg</code> na czarnej plakietce</li>
 </ul>
 </td>
