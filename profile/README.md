@@ -19,7 +19,7 @@ Logowanie, gra, radio, gazetka na korytarzu, a w drodze szkolny sklep. Wszystko 
 
 </div>
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/projekty.svg" width="30" height="30" alt=""> Projekty
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/projekty.svg" width="30" height="30" alt="">&nbsp;Projekty
 
 <table>
 <tr>
@@ -166,7 +166,7 @@ Logowanie, gra, radio, gazetka na korytarzu, a w drodze szkolny sklep. Wszystko 
 >
 > <a href="https://gorkaapi.pl/docs"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/button/zaloguj-przez-gorkaapi.png" alt="Zaloguj przez GorkaAPI" width="300"></a>
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/ludzie.svg" width="30" height="30" alt=""> Kto to robi
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/ludzie.svg" width="30" height="30" alt="">&nbsp;Kto to robi
 
 <table>
 <tr>
@@ -189,7 +189,7 @@ Logowanie, gra, radio, gazetka na korytarzu, a w drodze szkolny sklep. Wszystko 
 </tr>
 </table>
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/dolacz.svg" width="30" height="30" alt=""> Jak dołączyć
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/dolacz.svg" width="30" height="30" alt="">&nbsp;Jak dołączyć
 
 1. Załóż konto na GitHubie (jeśli jeszcze nie masz) i włącz weryfikację dwuetapową (2FA).
 2. Przeczytaj [CONTRIBUTING.md](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/CONTRIBUTING.md) i [zasady](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/CODE_OF_CONDUCT.md).
@@ -203,7 +203,7 @@ Logowanie, gra, radio, gazetka na korytarzu, a w drodze szkolny sklep. Wszystko 
 > [!NOTE]
 > **Nie musisz umieć programować, żeby pomóc.** Przydają się też zdjęcia panoram, grafiki, teksty, testowanie na telefonie i zgłaszanie błędów.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/ai.svg" width="30" height="30" alt=""> Kod pisany z AI
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/ai.svg" width="30" height="30" alt="">&nbsp;Kod pisany z AI
 
 Możesz używać AI (Claude, Copilot, ChatGPT, co tam masz). Sami z niego korzystamy. Liczy się to, co ląduje w repo, a za to odpowiadasz ty, nie model.
 
@@ -216,7 +216,7 @@ Możesz używać AI (Claude, Copilot, ChatGPT, co tam masz). Sami z niego korzys
 >
 > Kompletny slop zamykamy bez review: setki linijek wklejonych bez czytania, wymyślone funkcje i API, martwy kod, komentarze typu `// tu dodaj logikę`.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/pytania.svg" width="30" height="30" alt=""> Pytania i pomysły
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/pytania.svg" width="30" height="30" alt="">&nbsp;Pytania i pomysły
 
 Wszystko, co nie jest konkretnym błędem, wrzucaj do [Dyskusji](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions):
 
@@ -224,7 +224,7 @@ Wszystko, co nie jest konkretnym błędem, wrzucaj do [Dyskusji](https://github.
 - **Pomysły**: nowa funkcja, nowy projekt dla szkoły.
 - **Pokaz**: zrobiłeś coś fajnego na bazie naszego kodu, pochwal się.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/zasady.svg" width="30" height="30" alt=""> Zasady w skrócie
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/zasady.svg" width="30" height="30" alt="">&nbsp;Zasady w skrócie
 
 - Szanujemy się nawzajem. Pełna wersja: [kodeks postępowania](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/CODE_OF_CONDUCT.md).
 - Każda zmiana wchodzi przez pull request z review.
@@ -233,11 +233,11 @@ Wszystko, co nie jest konkretnym błędem, wrzucaj do [Dyskusji](https://github.
 > [!CAUTION]
 > **Dziury w zabezpieczeniach zgłaszamy prywatnie, nigdy w publicznym issue.** Zobacz [SECURITY.md](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/SECURITY.md). I żadnych haseł, kluczy API ani plików `.env` w repozytorium.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/szkola.svg" width="30" height="30" alt=""> Kto to prowadzi
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/szkola.svg" width="30" height="30" alt="">&nbsp;Kto to prowadzi
 
 Organizację prowadzą uczniowie (z pomocą nauczycieli). Nie jest to oficjalny dział szkoły, tylko grupa ludzi, którzy lubią coś budować. Kto kończy szkołę, przekazuje swoje projekty młodszym rocznikom, żeby nic nie umarło po maturze. Jak to działa, opisuje [GOVERNANCE.md](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/GOVERNANCE.md).
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/english.svg" width="30" height="30" alt=""> In English
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/english.svg" width="30" height="30" alt="">&nbsp;In English
 
 Górka Dev is a student-run group at a technical high school in Rabka, Poland. We build software for our own school: a single sign-on provider (gorkaapi), a GeoGuessr-style game on 360° photos of the building, a song request system for the school radio, a hallway kiosk newsletter, and soon a school marketplace. Everything is open source so younger students can keep the projects alive after we graduate.
 
@@ -246,6 +246,6 @@ The code and docs are mostly in Polish, but issues and pull requests in English 
 <br>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/brand/gorkadev-mark.svg" alt="" width="56" height="56"><br>
+<img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/brand/gorkadev-logo.svg" alt="Logo Górka Dev" width="72" height="72"><br>
 <sub>Górka Dev · Szkoła im. ks. prof. Tischnera · Rabka-Zdrój</sub>
 </div>
