@@ -1,10 +1,10 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/headers/contributing.svg" alt="Jak pomagać przy projektach Górka Dev" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/headers/contributing.svg?v=2" alt="Jak pomagać przy projektach Górka Dev" width="100%"></p>
 
 Fajnie, że chcesz coś dorzucić. Ten plik opisuje zasady wspólne dla wszystkich repozytoriów organizacji. Jak uruchomić konkretny projekt, znajdziesz w jego własnym `CONTRIBUTING.md` (albo w `README.md`, jeśli tamtego jeszcze nie ma).
 
 *English summary at the bottom.*
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/lista.svg" width="28" height="28" alt="">&nbsp;Spis treści
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/lista.svg?v=2" width="28" height="28" alt="">&nbsp;Spis treści
 
 1. [Zanim zaczniesz](#zanim-zaczniesz)
 2. [Jak wybrać zadanie](#jak-wybrać-zadanie)
@@ -14,7 +14,7 @@ Fajnie, że chcesz coś dorzucić. Ten plik opisuje zasady wspólne dla wszystki
 6. [Czego nie wrzucamy do repo](#czego-nie-wrzucamy-do-repo)
 7. [Jak uruchomić poszczególne projekty](#jak-uruchomić-poszczególne-projekty)
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/flaga.svg" width="28" height="28" alt="">&nbsp;Zanim zaczniesz
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/flaga.svg?v=2" width="28" height="28" alt="">&nbsp;Zanim zaczniesz
 
 - Przeczytaj [kodeks postępowania](CODE_OF_CONDUCT.md). Krótko: bez hejtu, bez wyśmiewania pytań.
 - Jeśli znalazłeś dziurę w zabezpieczeniach, **nie** pisz o niej w issue. Zobacz [SECURITY.md](SECURITY.md).
@@ -22,7 +22,7 @@ Fajnie, że chcesz coś dorzucić. Ten plik opisuje zasady wspólne dla wszystki
 - Kto za co odpowiada, kto merguje i jak zostać opiekunem projektu: [GOVERNANCE.md](GOVERNANCE.md).
 - Potrzebujesz Gita i konta na GitHubie. Jeśli nigdy nie robiłeś pull requesta, to nic. Napisz w Dyskusjach, ktoś ci pomoże przejść przez pierwszy.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/cel.svg" width="28" height="28" alt="">&nbsp;Jak wybrać zadanie
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/cel.svg?v=2" width="28" height="28" alt="">&nbsp;Jak wybrać zadanie
 
 1. Wejdź w zakładkę **Issues** projektu, który cię interesuje.
 2. Filtruj po etykietach:
@@ -35,7 +35,7 @@ Fajnie, że chcesz coś dorzucić. Ten plik opisuje zasady wspólne dla wszystki
 > [!TIP]
 > **Masz własny pomysł?** Najpierw opisz go w Dyskusjach w kategorii **Pomysły** albo załóż issue z szablonu „Propozycja funkcji”. Oszczędzisz sobie pisania czegoś, czego potem nie da się zmergować.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/galaz.svg" width="28" height="28" alt="">&nbsp;Fork, gałąź, pull request
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/galaz.svg?v=2" width="28" height="28" alt="">&nbsp;Fork, gałąź, pull request
 
 Pracujesz na forku. Opiekunowie projektu mogą tworzyć gałęzie bezpośrednio w swoim repo, ale flow jest ten sam: gałąź, pull request, review.
 
@@ -69,7 +69,7 @@ git fetch upstream
 git rebase upstream/main   # albo git merge upstream/main, jeśli rebase cię stresuje
 ```
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/commit.svg" width="28" height="28" alt="">&nbsp;Commity
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/commit.svg?v=2" width="28" height="28" alt="">&nbsp;Commity
 
 Używamy uproszczonego [Conventional Commits](https://www.conventionalcommits.org/pl/v1.0.0/):
 
@@ -97,7 +97,7 @@ docs: opisz zmienne DATABASE_URL i SESSION_SECRET
 
 Opis po polsku albo po angielsku, byle w jednym PR-ze w jednym języku. Pierwsza linia do około 72 znaków. Jeśli zmiana wymaga wyjaśnienia „dlaczego”, dopisz je w treści commita po pustej linii.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/pr.svg" width="28" height="28" alt="">&nbsp;Pull request i review
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/pr.svg?v=2" width="28" height="28" alt="">&nbsp;Pull request i review
 
 - Wypełnij szablon PR-a. Napisz, **co** zmieniasz i **jak to sprawdziłeś**.
 - Podepnij issue słowem kluczowym, np. `Closes #12`, żeby zamknęło się samo po merge'u.
@@ -122,7 +122,7 @@ Zasady review:
 >
 > Jeśli spora część kodu jest wygenerowana, napisz to w opisie PR-a, żeby recenzent wiedział, na co patrzeć uważniej. Kompletny slop (setki linijek wklejonych bez czytania, wymyślone API, martwy kod, komentarze typu `// tu dodaj logikę`) zamykamy bez review.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/zakaz.svg" width="28" height="28" alt="">&nbsp;Czego nie wrzucamy do repo
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/zakaz.svg?v=2" width="28" height="28" alt="">&nbsp;Czego nie wrzucamy do repo
 
 - plików `.env`, haseł, tokenów, kluczy API, kluczy prywatnych (`jwks.json`, `*.pem`)
 - baz danych z prawdziwymi danymi i zrzutów (`*.db`, `*.sql` z danymi uczniów)
@@ -132,7 +132,7 @@ Zasady review:
 > [!WARNING]
 > Jeśli coś takiego przypadkiem wypchniesz, **nie** próbuj tego po cichu usuwać. Napisz od razu do opiekunów (patrz [SECURITY.md](SECURITY.md)). Usunięcie pliku nie usuwa go z historii, więc sekret trzeba unieważnić i wygenerować nowy.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/terminal.svg" width="28" height="28" alt="">&nbsp;Jak uruchomić poszczególne projekty
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/terminal.svg?v=2" width="28" height="28" alt="">&nbsp;Jak uruchomić poszczególne projekty
 
 Każdy projekt ma swoje wymagania i instrukcję:
 
@@ -148,7 +148,7 @@ Jeśli instrukcja w repo jest nieaktualna albo coś nie działa, to też jest b�
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/english.svg" width="28" height="28" alt="">&nbsp;English summary
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/english.svg?v=2" width="28" height="28" alt="">&nbsp;English summary
 
 - Questions go to [Discussions](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions), security problems go through private reporting (see [SECURITY.md](SECURITY.md)), never public issues.
 - Pick an issue labelled `good first issue` or `help wanted`, comment that you are taking it. Unclaimed after 2 weeks of silence, it goes back to the pool.

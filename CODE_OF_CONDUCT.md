@@ -1,16 +1,16 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/headers/code-of-conduct.svg" alt="Kodeks postępowania" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/headers/code-of-conduct.svg?v=2" alt="Kodeks postępowania" width="100%"></p>
 
 Ten kodeks obowiązuje we wszystkich repozytoriach, issues, pull requestach i Dyskusjach organizacji Górka Dev, a także wtedy, gdy ktoś oficjalnie reprezentuje organizację gdzie indziej (np. na Discordzie klasy, na pokazie projektów w szkole).
 
 Jest to adaptacja [Contributor Covenant w wersji 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct.html), dopasowana do tego, że jesteśmy grupą uczniów jednej szkoły.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/serce.svg" width="28" height="28" alt="">&nbsp;Nasze zobowiązanie
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/serce.svg?v=2" width="28" height="28" alt="">&nbsp;Nasze zobowiązanie
 
 Jako członkowie, współtwórcy i opiekunowie zobowiązujemy się, że udział w naszej społeczności będzie wolny od nękania dla każdego, bez względu na wiek, wygląd, niepełnosprawność, pochodzenie etniczne, płeć, tożsamość i ekspresję płciową, poziom doświadczenia, wykształcenie, sytuację materialną, narodowość, religię, orientację seksualną, klasę, profil czy rocznik.
 
 Chcemy zachowywać się w sposób, który buduje otwartą, przyjazną, różnorodną i zdrową społeczność.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/ok.svg" width="28" height="28" alt="">&nbsp;Nasze standardy
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/ok.svg?v=2" width="28" height="28" alt="">&nbsp;Nasze standardy
 
 Przykłady zachowań, które budują dobrą atmosferę:
 
@@ -30,17 +30,17 @@ Przykłady zachowań niedopuszczalnych:
 - wykorzystywanie dostępu do naszych systemów (panel admina, panel DJ-a, baza danych) do podglądania lub zmieniania danych innych uczniów
 - inne zachowania, które w szkolnym albo zawodowym środowisku uznano by za nie na miejscu
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/zasady.svg" width="28" height="28" alt="">&nbsp;Obowiązki opiekunów
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/zasady.svg?v=2" width="28" height="28" alt="">&nbsp;Obowiązki opiekunów
 
 Właściciele i opiekunowie organizacji (patrz [GOVERNANCE.md](GOVERNANCE.md)) odpowiadają za wyjaśnianie i egzekwowanie tych zasad. Podejmują odpowiednie i sprawiedliwe działania w odpowiedzi na każde zachowanie, które uznają za niewłaściwe, zagrażające, obraźliwe lub szkodliwe.
 
 Opiekunowie mogą usuwać, edytować lub odrzucać komentarze, commity, kod, wpisy w wiki, issues i inne treści, które nie są zgodne z tym kodeksem. Jeśli to robią, wyjaśniają powód.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/cel.svg" width="28" height="28" alt="">&nbsp;Zakres
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/cel.svg?v=2" width="28" height="28" alt="">&nbsp;Zakres
 
 Kodeks obowiązuje we wszystkich przestrzeniach organizacji oraz wtedy, gdy ktoś publicznie ją reprezentuje: używa konta organizacji, pisze w jej imieniu albo występuje jako jej przedstawiciel na wydarzeniu.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/flaga.svg" width="28" height="28" alt="">&nbsp;Zgłaszanie
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/flaga.svg?v=2" width="28" height="28" alt="">&nbsp;Zgłaszanie
 
 Nie mamy wspólnego adresu e-mail, więc zgłoszenia przyjmujemy tak:
 
@@ -55,7 +55,7 @@ Wszyscy opiekunowie mają obowiązek zachować prywatność i bezpieczeństwo os
 > [!WARNING]
 > Jeśli sprawa dotyczy przemocy, zagrożenia czyjegoś bezpieczeństwa albo czegoś, co łamie statut szkoły lub prawo, opiekunowie przekażą ją wychowawcy, pedagogowi szkolnemu albo dyrekcji. Ten kodeks nie zastępuje szkolnych procedur.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/waga.svg" width="28" height="28" alt="">&nbsp;Wytyczne dotyczące konsekwencji
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/waga.svg?v=2" width="28" height="28" alt="">&nbsp;Wytyczne dotyczące konsekwencji
 
 Opiekunowie kierują się poniższymi wytycznymi, decydując o konsekwencjach naruszenia kodeksu.
 
@@ -83,7 +83,7 @@ Opiekunowie kierują się poniższymi wytycznymi, decydując o konsekwencjach na
 
 **Konsekwencja:** stałe zablokowanie w organizacji i usunięcie wszystkich uprawnień.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/ksiazka.svg" width="28" height="28" alt="">&nbsp;Źródło
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/ksiazka.svg?v=2" width="28" height="28" alt="">&nbsp;Źródło
 
 Ten kodeks jest adaptacją [Contributor Covenant](https://www.contributor-covenant.org), wersja 2.1, dostępnej pod adresem <https://www.contributor-covenant.org/version/2/1/code_of_conduct.html>. Wytyczne dotyczące konsekwencji są inspirowane [drabiną egzekwowania kodeksu Mozilli](https://github.com/mozilla/diversity).
 

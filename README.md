@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/headers/github-repo.svg" alt="Repo .github organizacji Górka Dev" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/headers/github-repo.svg?v=2" alt="Repo .github organizacji Górka Dev" width="100%"></p>
 
 Specjalne repozytorium organizacji Górka Dev. GitHub czyta z niego:
 
@@ -22,13 +22,13 @@ Jeśli repo projektu ma własny plik (np. swój `CONTRIBUTING.md`), GitHub pokaz
 > [!IMPORTANT]
 > Zmiany tutaj dotyczą wszystkich projektów, więc wymagają zgody właścicieli (patrz `.github/CODEOWNERS` i [GOVERNANCE.md](GOVERNANCE.md)).
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/gwiazda.svg" width="28" height="28" alt="">&nbsp;Logo
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/gwiazda.svg?v=2" width="28" height="28" alt="">&nbsp;Logo
 
 <table>
 <tr>
-<td align="center" valign="middle" width="34%"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/brand/gorkadev-logo.svg" alt="Logo Górka Dev" width="200"></td>
+<td align="center" valign="middle" width="34%"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/brand/gorkadev-logo.svg?v=2" alt="Logo Górka Dev" width="200"></td>
 <td valign="middle">
-<p><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/brand/gorkadev-wordmark-black.svg" alt="Górka Dev" width="100%"></p>
+<p><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/brand/gorkadev-wordmark-black.svg?v=2" alt="Górka Dev" width="100%"></p>
 <p>Logo to góra narysowana spadającymi symbolami: na czarnym tle leci szary deszcz znaków, a te, które wpadają w kształt góry, świecą gradientem (magenta, fiolet, cyjan) z białymi szczytami.</p>
 <ul>
 <li><code>profile/assets/brand/gorkadev-logo.svg</code>: animowane logo</li>

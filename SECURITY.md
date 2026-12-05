@@ -1,10 +1,10 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/headers/security.svg" alt="Bezpieczeństwo" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/headers/security.svg?v=2" alt="Bezpieczeństwo" width="100%"></p>
 
 Nasze aplikacje działają w prawdziwej szkole i trzymają dane prawdziwych uczniów: adresy e-mail, klasy, hasła (w postaci skrótów), wyniki z gier, prośby do radia. Dlatego dziury w zabezpieczeniach traktujemy poważnie i prosimy o zgłaszanie ich prywatnie.
 
 *English version below.*
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/klodka.svg" width="28" height="28" alt="">&nbsp;Jak zgłosić podatność
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/klodka.svg?v=2" width="28" height="28" alt="">&nbsp;Jak zgłosić podatność
 
 > [!CAUTION]
 > **Nie zakładaj publicznego issue, nie pisz o tym w Dyskusjach ani na grupie klasowej.** Publiczny opis dziury to instrukcja dla każdego, kto chce ją wykorzystać, zanim zdążymy ją załatać.
@@ -30,7 +30,7 @@ Jeśli przycisk **Report a vulnerability** nie jest widoczny, podejdź do które
 - kroki, żeby to odtworzyć na **lokalnej** kopii projektu
 - jeśli masz pomysł na poprawkę, opisz go albo dołącz łatkę
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/zegar.svg" width="28" height="28" alt="">&nbsp;Co się dzieje dalej
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/zegar.svg?v=2" width="28" height="28" alt="">&nbsp;Co się dzieje dalej
 
 Jesteśmy uczniami, nie firmą z dyżurem 24/7, ale:
 
@@ -40,7 +40,7 @@ Jesteśmy uczniami, nie firmą z dyżurem 24/7, ale:
 
 Jeśli przez 14 dni nikt nie odpowie, przypomnij się w zgłoszeniu albo powiedz o tym nauczycielowi, który jest właścicielem organizacji.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/cel.svg" width="28" height="28" alt="">&nbsp;Co obejmuje ta polityka
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/cel.svg?v=2" width="28" height="28" alt="">&nbsp;Co obejmuje ta polityka
 
 **Tak:**
 
@@ -61,7 +61,7 @@ Jeśli przez 14 dni nikt nie odpowie, przypomnij się w zgłoszeniu albo powiedz
 - fizyczny dostęp do komputera z kioskiem albo do pokoju radia
 - brakujące nagłówki czy „najlepsze praktyki” bez pokazania realnego skutku. Takie rzeczy możesz zgłosić jako zwykłe issue z etykietą `security`.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/kolba.svg" width="28" height="28" alt="">&nbsp;Zasady testowania
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/kolba.svg?v=2" width="28" height="28" alt="">&nbsp;Zasady testowania
 
 To są systemy, z których codziennie korzystają uczniowie naszej szkoły. Dlatego:
 
@@ -74,13 +74,13 @@ To są systemy, z których codziennie korzystają uczniowie naszej szkoły. Dlat
 > [!NOTE]
 > Jeśli działasz w dobrej wierze i trzymasz się tych zasad, nie będziemy mieć do ciebie pretensji o samo szukanie dziur. Wręcz przeciwnie, dziękujemy. Pamiętaj jednak, że my nie możemy zdecydować za szkołę ani za prawo: wejście na cudze konto albo grzebanie w prawdziwych danych to coś zupełnie innego niż zgłoszenie błędu.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/tag.svg" width="28" height="28" alt="">&nbsp;Wspierane wersje
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/tag.svg?v=2" width="28" height="28" alt="">&nbsp;Wspierane wersje
 
 Poprawki bezpieczeństwa robimy tylko na gałęzi domyślnej każdego repozytorium (`main` albo `master`). Starsze wersje i forki nie są wspierane.
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/english.svg" width="28" height="28" alt="">&nbsp;English
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/english.svg?v=2" width="28" height="28" alt="">&nbsp;English
 
 Please report security issues **privately**: open the affected repository, go to **Security > Report a vulnerability**, and fill in the form. Do not open public issues or discussions about vulnerabilities. If you are unsure which repo is affected, use [gorkaapi](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkaapi/security/advisories/new).
 

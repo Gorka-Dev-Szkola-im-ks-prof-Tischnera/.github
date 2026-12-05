@@ -1,10 +1,10 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/headers/governance.svg" alt="Jak działa organizacja" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/headers/governance.svg?v=2" alt="Jak działa organizacja" width="100%"></p>
 
 Górka Dev to grupa uczniów, która robi oprogramowanie dla własnej szkoły. Największy problem takich grup jest prosty: autorzy kończą szkołę, a projekty umierają razem z ich kontami. Ten dokument jest po to, żeby u nas tak nie było.
 
 *English summary at the bottom.*
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/ludzie.svg" width="28" height="28" alt="">&nbsp;Role
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/ludzie.svg?v=2" width="28" height="28" alt="">&nbsp;Role
 
 | Rola | Kto | Co może |
 |---|---|---|
@@ -14,7 +14,7 @@ Górka Dev to grupa uczniów, która robi oprogramowanie dla własnej szkoły. N
 
 Obecny skład widać w zakładce **People** organizacji i w zakładce **Teams** (zespoły `owners`, `maintainers`, zespół każdego projektu, `contributors`). Opiekunowie każdego projektu są wpisani do pliku `.github/CODEOWNERS` w jego repo, więc GitHub sam prosi ich o review.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/gwiazda.svg" width="28" height="28" alt="">&nbsp;Jak zostać opiekunem projektu
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/gwiazda.svg?v=2" width="28" height="28" alt="">&nbsp;Jak zostać opiekunem projektu
 
 Nie ma egzaminu. Liczy się to, że ktoś już de facto opiekuje się projektem.
 
@@ -25,7 +25,7 @@ Nie ma egzaminu. Liczy się to, że ktoś już de facto opiekuje się projektem.
 
 Nie ma limitu wieku ani klasy. Pierwszoklasista może opiekować się projektem, jeśli go ogarnia.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/przekazanie.svg" width="28" height="28" alt="">&nbsp;Przekazanie projektów przed maturą
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/przekazanie.svg?v=2" width="28" height="28" alt="">&nbsp;Przekazanie projektów przed maturą
 
 > [!IMPORTANT]
 > To jest najważniejsza część tego dokumentu.
@@ -48,7 +48,7 @@ Każdy projekt ma zawsze co najmniej jednego opiekuna, który **nie** jest w kla
 
 **Przegląd dostępu co wrzesień.** Właściciele przechodzą przez listę członków i zespołów: usuwają osoby, które nie są już aktywne, sprawdzają, czy każdy projekt ma opiekuna i czy co najmniej dwóch właścicieli ma działające 2FA.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/waga.svg" width="28" height="28" alt="">&nbsp;Jak podejmujemy decyzje
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/waga.svg?v=2" width="28" height="28" alt="">&nbsp;Jak podejmujemy decyzje
 
 - **Codzienne sprawy w projekcie** (czy zmergować PR, jak nazwać funkcję) decydują opiekunowie tego projektu. Wystarczy 1 zatwierdzenie w review.
 - **Większe zmiany w projekcie** (zmiana frameworka albo bazy, usunięcie funkcji, z której ktoś korzysta, nowa zależność od płatnej usługi) idą najpierw do Dyskusji. Jeśli przez **7 dni** nikt z opiekunów projektu nie zgłosi sprzeciwu, zmiana jest przyjęta (tzw. *lazy consensus*).
@@ -58,11 +58,11 @@ Każdy projekt ma zawsze co najmniej jednego opiekuna, który **nie** jest w kla
 
 Wszystko, co dotyczy danych uczniów albo tego, co aplikacje pokazują w szkole publicznie (gazetka na korytarzu, ekran w radiu), w razie wątpliwości konsultujemy z nauczycielem albo dyrekcją.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/plus.svg" width="28" height="28" alt="">&nbsp;Nowe projekty
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/plus.svg?v=2" width="28" height="28" alt="">&nbsp;Nowe projekty
 
 Ktoś chce zrobić nowy projekt w organizacji? Opisuje go w Dyskusjach (kategoria *Pomysły*): co to ma robić, dla kogo, kto będzie opiekunem. Po 7 dniach bez sprzeciwu właściciel tworzy repo, zespół projektu i dodaje go do tabeli na stronie organizacji. Każde nowe repo dostaje od razu: `README.md`, licencję, `CODEOWNERS`, etykiety (skrypt `scripts/sync-labels.sh`) i CI z szablonu organizacji.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/archiwum.svg" width="28" height="28" alt="">&nbsp;Archiwizacja
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/archiwum.svg?v=2" width="28" height="28" alt="">&nbsp;Archiwizacja
 
 Projekt archiwizujemy (Settings > General > Danger Zone > *Archive this repository*), gdy:
 
@@ -79,13 +79,13 @@ Procedura:
 > [!NOTE]
 > **Nie usuwamy repozytoriów.** Zarchiwizowane repo jest tylko do odczytu, ale kod zostaje i można je w każdej chwili odarchiwizować, jeśli ktoś z młodszego rocznika chce do niego wrócić. Usunąć repo można tylko wtedy, gdy zawiera dane, których nie wolno publikować, i nie da się tego naprawić inaczej.
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/olowek.svg" width="28" height="28" alt="">&nbsp;Zmiana tych zasad
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/olowek.svg?v=2" width="28" height="28" alt="">&nbsp;Zmiana tych zasad
 
 Ten dokument zmienia się przez pull request w repozytorium `.github`, po 7 dniach dyskusji, za zgodą większości właścicieli.
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/english.svg" width="28" height="28" alt="">&nbsp;English summary
+## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/english.svg?v=2" width="28" height="28" alt="">&nbsp;English summary
 
 - **Roles:** owners (2 to 4 people, ideally including a teacher; full admin), project maintainers (1 to 3 per project; review, merge, triage, *Maintain* role), contributors (anyone who sends a PR).
 - **Becoming a maintainer:** about 3 merged PRs or equivalent work, at least a month of activity, a nomination in Discussions, 7 days without objection.
