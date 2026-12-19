@@ -4,8 +4,14 @@ contact_links:
     url: https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/categories/pytania
     about: Pytania zadawaj w Dyskusjach (kategoria Pytania), nie w issues.
   - name: Luźny pomysł do obgadania
-    url: https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/categories/pomysly
+    url: https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/categories/nowe-funkcje
     about: Zanim założysz issue z propozycją, możesz omówić pomysł w Dyskusjach.
+  - name: Opinia o apce (dla uczniów i nauczycieli)
+    url: https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/new?category=opinie-o-apkach
+    about: Nie programujesz, a coś działa źle, wkurza albo czegoś brakuje? Napisz w Dyskusjach.
+  - name: Nowy projekt albo przeniesienie repo
+    url: https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/new?category=nowy-projekt
+    about: Nowe projekty omawiamy w Dyskusjach przez 7 dni. Zasady są w NOWY-PROJEKT.md.
   - name: Dziura w zabezpieczeniach
     url: https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/SECURITY.md
     about: Nie zgłaszaj jej publicznie. Użyj zakładki Security > Report a vulnerability w repozytorium, którego dotyczy. Tutaj jest instrukcja.

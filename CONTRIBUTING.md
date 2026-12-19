@@ -33,7 +33,7 @@ Fajnie, że chcesz coś dorzucić. Ten plik opisuje zasady wspólne dla wszystki
 5. Jeśli przez **2 tygodnie** nie ma żadnego postępu (commita, draftu PR, komentarza), zadanie wraca do puli. Bez urazy, po prostu ktoś inny może chcieć je zrobić.
 
 > [!TIP]
-> **Masz własny pomysł?** Najpierw opisz go w Dyskusjach w kategorii **Pomysły** albo załóż issue z szablonu „Propozycja funkcji”. Oszczędzisz sobie pisania czegoś, czego potem nie da się zmergować.
+> **Masz własny pomysł?** Najpierw opisz go w Dyskusjach w kategorii **Nowe funkcje** albo załóż issue z szablonu „Propozycja funkcji”. Oszczędzisz sobie pisania czegoś, czego potem nie da się zmergować.
 
 ## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/galaz.svg" width="28" height="28" alt="">&nbsp;Fork, gałąź, pull request
 
@@ -127,6 +127,8 @@ Zasady review:
 - plików `.env`, haseł, tokenów, kluczy API, kluczy prywatnych (`jwks.json`, `*.pem`)
 - baz danych z prawdziwymi danymi i zrzutów (`*.db`, `*.sql` z danymi uczniów)
 - prawdziwych adresów e-mail, nazwisk ani zdjęć uczniów, którzy się na to nie zgodzili
+- zdjęć, portretów i karykatur prawdziwych nauczycieli i uczniów bez ich zgody (też jako avatary botów czy naklejki)
+- fontów, grafik i dźwięków, których licencja nie pozwala ich rozpowszechniać (fonty komercyjne, „tylko do użytku osobistego”, rzeczy z płatnych paczek). Fonty z Google Fonts na OFL są w porządku
 - folderów `node_modules`, `dist`, `.venv` i innych rzeczy, które da się wygenerować
 
 > [!WARNING]
@@ -138,11 +140,11 @@ Każdy projekt ma swoje wymagania i instrukcję:
 
 | Repo | Gdzie szukać instrukcji | W skrócie |
 |---|---|---|
-| [gorkaapi](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkaapi) | `CONTRIBUTING.md`, `README.md` | Node 20+, PostgreSQL (albo `docker compose up`) |
-| [gorkaguesser-recoded](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkaguesser-recoded) | `CONTRIBUTING.md`, `README.md` | Node 20+, PostgreSQL, Prisma |
+| [gorkaapi](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkaapi) | `CONTRIBUTING.md`, `README.md` | Node 22 (`.nvmrc`), PostgreSQL (albo `docker compose up`) |
+| [gorkaguesser-recoded](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkaguesser-recoded) | `CONTRIBUTING.md`, `README.md` | Node 20.19+, PostgreSQL, Prisma. Repo ma nową historię od 19.12.2026: stary klon usuń i sklonuj od nowa |
 | [radio-gorka-v2](https://github.com/daniel-kub/radio-gorka-v2) | `CONTRIBUTING.md`, `README.md` | Python 3.10+, Node 18+, MySQL albo MariaDB |
 | [GorkaGazetkaElektroniczna](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/GorkaGazetkaElektroniczna) | `CONTRIBUTING.md`, `README.md` | Node 20+, Electron. Sam podgląd w przeglądarce: `npm run dev:web` |
-| [gorkasklep](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkasklep) | `README.md` | jeszcze nic do uruchomienia |
+| [gorkasklep](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkasklep) | `README.md` | Node 20+, Expo: `npm install`, potem `npm start` (Android, iOS albo web) |
 
 Jeśli instrukcja w repo jest nieaktualna albo coś nie działa, to też jest błąd. Zgłoś go albo popraw, PR z `docs:` jest bardzo mile widziany.
 

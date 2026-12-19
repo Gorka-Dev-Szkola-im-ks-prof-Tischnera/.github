@@ -12,6 +12,11 @@
 </p>
 
 <p>
+<a href="https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/PROJEKTY.md"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/pills/stan-projektow.svg" alt="Stan projektów" height="46"></a>
+<a href="https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/NOWY-PROJEKT.md"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/pills/nowy-projekt.svg" alt="Nowy projekt" height="46"></a>
+</p>
+
+<p>
 Projekty uczniów Technikum w Rabce (Szkoła im. ks. prof. Tischnera), pisane dla naszej szkoły.<br>
 Logowanie, gra, radio, gazetka na korytarzu, a w drodze szkolny sklep. Wszystko open source,<br>
 żeby kolejne roczniki mogły to rozwijać, kiedy obecni autorzy skończą szkołę.
@@ -21,15 +26,17 @@ Logowanie, gra, radio, gazetka na korytarzu, a w drodze szkolny sklep. Wszystko 
 
 ## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/projekty.svg" width="30" height="30" alt="">&nbsp;Projekty
 
+Status, opiekunowie i to, gdzie przyda się pomoc: [PROJEKTY.md](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/PROJEKTY.md).
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
 <a href="https://gorkaapi.pl"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/logos/gorkaapi.png" alt="GorkaAPI" height="64"></a>
 
-<h3><a href="https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkaapi">gorkaapi</a> <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/status/beta.svg" alt="beta" height="24"></h3>
+<h3><a href="https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkaapi">gorkaapi</a> <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/status/dziala.svg" alt="działa" height="24"></h3>
 
-<p>Szkolny dostawca logowania OAuth 2.0 / OpenID Connect. Uczeń raz potwierdza szkolny e-mail, a potem wchodzi do każdej szkolnej apki jednym przyciskiem. Backend gotowy, interfejs w drodze.</p>
+<p>Szkolny dostawca logowania OAuth 2.0 / OpenID Connect. Uczeń raz potwierdza szkolny e-mail, a potem wchodzi do każdej szkolnej apki jednym przyciskiem. Działa na gorkaapi.pl, razem z dokumentacją i gotowym kodem dla innych apek.</p>
 
 <p>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
@@ -53,9 +60,9 @@ Logowanie, gra, radio, gazetka na korytarzu, a w drodze szkolny sklep. Wszystko 
 
 <a href="https://gorkaguesser.pl"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/logos/gorkaguesser.png" alt="GórkaGuesser" height="64"></a>
 
-<h3><a href="https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkaguesser-recoded">GórkaGuesser</a> <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/status/dziala.svg" alt="działa" height="24"></h3>
+<h3><a href="https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkaguesser-recoded">GórkaGuesser</a> <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/status/przerwa.svg" alt="przerwa" height="24"></h3>
 
-<p>Gra w stylu GeoGuessr na panoramach 360° naszej szkoły. Patrzysz na korytarz i zgadujesz na planie piętra, gdzie jesteś. Tryb solo, versus na żywo, sklep i battle pass.</p>
+<p>Gra w stylu GeoGuessr na panoramach 360° naszej szkoły. Patrzysz na korytarz i zgadujesz na planie piętra, gdzie jesteś. Tryb solo, versus na żywo, sklep i battle pass. Teraz przerwa między sezonami: sezon 3.0 rusza <b>1 stycznia 2027</b>.</p>
 
 <p>
 <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 16">
@@ -110,7 +117,7 @@ Logowanie, gra, radio, gazetka na korytarzu, a w drodze szkolny sklep. Wszystko 
 
 <h3><a href="https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/GorkaGazetkaElektroniczna">Gazetka Elektroniczna</a> <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/status/dziala.svg" alt="działa" height="24"></h3>
 
-<p>Gazetka na monitor przy korytarzu: wielki licznik do końca lekcji, ogłoszenia, pogoda. Działa jako kiosk w Electronie, a <a href="https://gorka-dev-szkola-im-ks-prof-tischnera.github.io/GorkaGazetkaElektroniczna/">podgląd w przeglądarce</a> jest na GitHub Pages.</p>
+<p>Gazetka na monitor przy korytarzu: licznik do dzwonka, aktualności ze strony szkoły z kodem QR, Instagram i TikTok szkoły, kalendarz, numerek i pogoda. Treści zmienia się z telefonu w panelu admina. Działa jako kiosk w Electronie, a <a href="https://gorka-dev-szkola-im-ks-prof-tischnera.github.io/GorkaGazetkaElektroniczna/">podgląd w przeglądarce</a> jest na GitHub Pages.</p>
 
 <p>
 <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron">
@@ -119,7 +126,7 @@ Logowanie, gra, radio, gazetka na korytarzu, a w drodze szkolny sklep. Wszystko 
 <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
 </p>
 
-<a href="https://gorka-dev-szkola-im-ks-prof-tischnera.github.io/GorkaGazetkaElektroniczna/"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/screens/gazetka.webp" alt="Gazetka w trakcie lekcji: licznik do dzwonka, pogoda i ogłoszenia" width="100%"></a>
+<a href="https://gorka-dev-szkola-im-ks-prof-tischnera.github.io/GorkaGazetkaElektroniczna/"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/screens/gazetka.webp" alt="Gazetka w trakcie lekcji: aktualność ze strony szkoły z kodem QR, a na dole czas do dzwonka, numerek, pogoda i godzina" width="100%"></a>
 
 <p>
 <a href="https://gorka-dev-szkola-im-ks-prof-tischnera.github.io/GorkaGazetkaElektroniczna/"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/pills/gazetka-podglad.svg" alt="podgląd na żywo" height="40"></a>
@@ -136,15 +143,20 @@ Logowanie, gra, radio, gazetka na korytarzu, a w drodze szkolny sklep. Wszystko 
 
 <a href="https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkasklep"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/logos/gorkasklep.svg" alt="gorkasklep" height="64"></a>
 
-<h3><a href="https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkasklep">gorkasklep</a> <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/status/planowany.svg" alt="planowany" height="24"></h3>
+<h3><a href="https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkasklep">gorkasklep</a> <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/status/w-budowie.svg" alt="w budowie" height="24"></h3>
 
-<p>Szkolny marketplace na logowaniu GorkaAPI: podręczniki, druk 3D, grafiki, usługi, rzeczy do oddania. Na razie pomysł i puste repo, więc to dobry moment, żeby dołączyć i mieć wpływ na to, jak będzie wyglądał.</p>
+<p>Szkolne ogłoszenia: podręczniki, elektronika, druk 3D, grafiki, usługi, rzeczy do oddania. Aplikacja mobilna jest w budowie (logowanie i sesje już działają), więc to dobry moment, żeby dołączyć i mieć wpływ na to, jak będzie wyglądać.</p>
 
-<p><img src="https://img.shields.io/badge/stack-do_ustalenia-lightgrey?style=flat-square" alt="stack do ustalenia"></p>
+<p>
+<img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo">
+<img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+</p>
 
 <p><sub><b>AUTORZY</b></sub><br>
 <a href="https://github.com/ReimaginedPixel"><img src="https://avatars.githubusercontent.com/ReimaginedPixel?s=80" alt="ReimaginedPixel" title="ReimaginedPixel" width="40" height="40"></a>
 <a href="https://github.com/daniel-kub"><img src="https://avatars.githubusercontent.com/daniel-kub?s=80" alt="daniel-kub" title="daniel-kub" width="40" height="40"></a>
+<a href="https://github.com/wseng"><img src="https://avatars.githubusercontent.com/wseng?s=80" alt="wseng" title="wseng" width="40" height="40"></a>
 <a href="https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/CONTRIBUTING.md"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/people/ty.svg" alt="Tu możesz być ty" title="Tu możesz być ty" width="40" height="40"></a>
 </p>
 
@@ -155,7 +167,9 @@ Logowanie, gra, radio, gazetka na korytarzu, a w drodze szkolny sklep. Wszystko 
 
 <h3>Twój projekt?</h3>
 
-<p>Masz pomysł na apkę dla szkoły? Opisz go w <a href="https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions">Dyskusjach</a> w kategorii <b>Pomysły</b>. Pomożemy ruszyć, a logowanie uczniów masz od ręki z GorkaAPI.</p>
+<p>Masz pomysł na apkę dla szkoły albo projekt, który chcesz tu przenieść? Opisz go w <a href="https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions">Dyskusjach</a> w kategorii <b>Nowy projekt</b>. Cała droga krok po kroku jest w <a href="https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/NOWY-PROJEKT.md">NOWY-PROJEKT.md</a>, a logowanie uczniów masz od ręki z GorkaAPI.</p>
+
+<p><a href="https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/NOWY-PROJEKT.md"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/pills/nowy-projekt.svg" alt="Nowy projekt" height="40"></a></p>
 
 </td>
 </tr>
@@ -195,7 +209,7 @@ Logowanie, gra, radio, gazetka na korytarzu, a w drodze szkolny sklep. Wszystko 
 2. Przeczytaj [CONTRIBUTING.md](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/CONTRIBUTING.md) i [zasady](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/CODE_OF_CONDUCT.md).
 3. Wybierz projekt i poszukaj issue z etykietą **`good first issue`**. Napisz w komentarzu, że je bierzesz.
 4. Zrób forka, napraw, wyślij pull request. Ktoś z opiekunów projektu zrobi review.
-5. Po kilku PR-ach możesz poprosić o dołączenie do organizacji (napisz w [Dyskusjach](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions) albo zagadaj kogoś w szkole). Szczegóły w [GOVERNANCE.md](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/GOVERNANCE.md).
+5. Po kilku PR-ach możesz poprosić o dołączenie do organizacji (napisz w [Dyskusjach](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions) w kategorii **Rekrutacja** albo zagadaj kogoś w szkole). Szczegóły w [GOVERNANCE.md](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/GOVERNANCE.md).
 
 > [!WARNING]
 > **Bez 2FA ani rusz.** Organizacja wymaga weryfikacji dwuetapowej: bez niej nie dostaniesz dostępu do niczego, co jest tylko dla członków.
@@ -221,8 +235,11 @@ Możesz używać AI (Claude, Copilot, ChatGPT, co tam masz). Sami z niego korzys
 Wszystko, co nie jest konkretnym błędem, wrzucaj do [Dyskusji](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions):
 
 - **Pytania**: nie działa ci coś przy uruchamianiu, nie wiesz, od czego zacząć.
-- **Pomysły**: nowa funkcja, nowy projekt dla szkoły.
+- **Nowe funkcje**: pomysł na funkcję albo poprawkę w apce, która już działa.
+- **Nowy projekt**: propozycja nowej apki dla szkoły albo przeniesienia twojego repo do organizacji.
+- **Opinie o apkach**: dla wszystkich uczniów i nauczycieli. Co działa, co wkurza, czego brakuje.
 - **Pokaz**: zrobiłeś coś fajnego na bazie naszego kodu, pochwal się.
+- **Rekrutacja**: chcesz dołączyć do Górka Dev albo do konkretnego projektu? Przedstaw się.
 
 ## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/zasady.svg" width="30" height="30" alt="">&nbsp;Zasady w skrócie
 
