@@ -184,19 +184,23 @@ Status, opiekunowie i to, gdzie przyda się pomoc: [PROJEKTY.md](https://github.
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%">
+<td align="center" valign="top" width="20%">
 <a href="https://github.com/ReimaginedPixel"><img src="https://avatars.githubusercontent.com/ReimaginedPixel?s=160" alt="ReimaginedPixel" width="80" height="80"><br><b>ReimaginedPixel</b></a><br>
 <sub>gorkaapi · GórkaGuesser<br>Gazetka · gorkasklep</sub>
 </td>
-<td align="center" valign="top" width="25%">
+<td align="center" valign="top" width="20%">
 <a href="https://github.com/daniel-kub"><img src="https://avatars.githubusercontent.com/daniel-kub?s=160" alt="daniel-kub" width="80" height="80"><br><b>daniel-kub</b></a><br>
 <sub>Radio Górka<br>gorkasklep</sub>
 </td>
-<td align="center" valign="top" width="25%">
+<td align="center" valign="top" width="20%">
 <a href="https://github.com/MrTostus"><img src="https://avatars.githubusercontent.com/MrTostus?s=160" alt="MrTostus" width="80" height="80"><br><b>MrTostus</b></a><br>
 <sub>pomoc przy<br>GórkaGuesser</sub>
 </td>
-<td align="center" valign="top" width="25%">
+<td align="center" valign="top" width="20%">
+<a href="https://github.com/wseng"><img src="https://avatars.githubusercontent.com/wseng?s=160" alt="wseng" width="80" height="80"><br><b>wseng</b></a><br>
+<sub>gorkasklep</sub>
+</td>
+<td align="center" valign="top" width="20%">
 <a href="https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/CONTRIBUTING.md"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/people/ty.svg" alt="Tu możesz być ty" width="80" height="80"><br><b>Ty?</b></a><br>
 <sub>pierwszy PR<br>i jesteś tutaj</sub>
 </td>
