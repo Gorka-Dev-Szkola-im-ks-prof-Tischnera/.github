@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Masz luźny pomysł i chcesz go najpierw obgadać? Lepiej wrzuć go do [Dyskusji, kategoria Pomysły](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions). Issue zakładaj, gdy wiesz już mniej więcej, co ma powstać.
+        Masz luźny pomysł i chcesz go najpierw obgadać? Lepiej wrzuć go do [Dyskusji, kategoria Nowe funkcje](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/categories/nowe-funkcje). Issue zakładaj, gdy wiesz już mniej więcej, co ma powstać.
   - type: textarea
     id: problem
     attributes:

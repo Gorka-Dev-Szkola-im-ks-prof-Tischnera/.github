@@ -25,7 +25,8 @@ Issue z pytaniami będą zamykane z prośbą o przeniesienie do Dyskusji. To nic
 
 ## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/zarowka.svg" width="28" height="28" alt="">&nbsp;Pomysły i pokazy
 
-- Pomysł na nową funkcję albo nowy projekt dla szkoły: kategoria **Pomysły**.
+- Pomysł na nową funkcję albo poprawkę w istniejącej apce: kategoria **Nowe funkcje**.
+- Nowy projekt dla szkoły albo przeniesienie twojego repo do organizacji: kategoria **Nowy projekt** (zobacz [NOWY-PROJEKT.md](NOWY-PROJEKT.md)).
 - Zrobiłeś coś na bazie naszego kodu albo chcesz pokazać postęp: kategoria **Pokaz**.
 
 ## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/klodka.svg" width="28" height="28" alt="">&nbsp;Bezpieczeństwo
@@ -35,7 +36,7 @@ Issue z pytaniami będą zamykane z prośbą o przeniesienie do Dyskusji. To nic
 
 ## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/uwaga.svg" width="28" height="28" alt="">&nbsp;Problemy z działającą aplikacją
 
-Jeśli jesteś zwykłym użytkownikiem (nie programistą) i np. nie możesz się zalogować do GórkaGuessera albo radio nie przyjmuje twojej prośby, napisz w Dyskusjach w kategorii **Pytania**, albo po prostu podejdź do kogoś z opiekunów w szkole.
+Jeśli jesteś zwykłym użytkownikiem (nie programistą) i np. nie możesz się zalogować do GórkaGuessera albo radio nie przyjmuje twojej prośby, napisz w Dyskusjach w kategorii **Opinie o apkach**, albo po prostu podejdź do kogoś z opiekunów w szkole. Kto opiekuje się czym, znajdziesz w [PROJEKTY.md](PROJEKTY.md).
 
 > [!WARNING]
 > Nie podawaj w publicznym wpisie swojego hasła ani pełnego adresu e-mail.

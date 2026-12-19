@@ -20,7 +20,7 @@ Nie ma egzaminu. Liczy się to, że ktoś już de facto opiekuje się projektem.
 
 1. Masz co najmniej **3 zmergowane PR-y** w danym projekcie albo podobny wkład w inny sposób (review, porządne issues, dokumentacja, grafiki).
 2. Działasz w projekcie od co najmniej **miesiąca**.
-3. Obecny opiekun projektu albo właściciel zgłasza cię w Dyskusjach (kategoria *Ogłoszenia*, jeśli jest, albo *Pomysły*). Możesz też zgłosić się sam.
+3. Obecny opiekun projektu albo właściciel zgłasza cię w Dyskusjach w kategorii *Rekrutacja*. Możesz też zgłosić się sam.
 4. Przez **7 dni** każdy członek organizacji może zgłosić uwagi. Jeśli nikt z opiekunów tego projektu ani właścicieli nie zgłosi sprzeciwu, właściciel dodaje cię do zespołu projektu z rolą *Maintain* i do `CODEOWNERS`.
 
 Nie ma limitu wieku ani klasy. Pierwszoklasista może opiekować się projektem, jeśli go ogarnia.
@@ -60,7 +60,9 @@ Wszystko, co dotyczy danych uczniów albo tego, co aplikacje pokazują w szkole 
 
 ## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/plus.svg" width="28" height="28" alt="">&nbsp;Nowe projekty
 
-Ktoś chce zrobić nowy projekt w organizacji? Opisuje go w Dyskusjach (kategoria *Pomysły*): co to ma robić, dla kogo, kto będzie opiekunem. Po 7 dniach bez sprzeciwu właściciel tworzy repo, zespół projektu i dodaje go do tabeli na stronie organizacji. Każde nowe repo dostaje od razu: `README.md`, licencję, `CODEOWNERS`, etykiety (skrypt `scripts/sync-labels.sh`) i CI z szablonu organizacji.
+Ktoś chce zrobić nowy projekt w organizacji albo przenieść tu swój? Opisuje go w Dyskusjach w kategorii *Nowy projekt*: co to ma robić, dla kogo, kto będzie opiekunem. Po 7 dniach bez sprzeciwu właściciel tworzy repo (albo przyjmuje je transferem) i zespół projektu, a projekt trafia do [PROJEKTY.md](PROJEKTY.md) i na stronę organizacji.
+
+Całą drogę krok po kroku, minimum, które ma każde repo, i checklistę przed upublicznieniem opisuje [NOWY-PROJEKT.md](NOWY-PROJEKT.md).
 
 ## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/archiwum.svg" width="28" height="28" alt="">&nbsp;Archiwizacja
 
@@ -74,7 +76,7 @@ Procedura:
 
 1. Ktoś proponuje archiwizację w Dyskusjach.
 2. **14 dni** na sprzeciw albo zgłoszenie się nowego opiekuna.
-3. Jeśli nikt się nie zgłosi: opiekun dopisuje na górze README notkę, że projekt jest zarchiwizowany i dlaczego, zamyka otwarte PR-y z podziękowaniem, wyłącza działające wdrożenie (i usuwa jego sekrety), a właściciel archiwizuje repo.
+3. Jeśli nikt się nie zgłosi: opiekun dopisuje na górze README notkę, że projekt jest zarchiwizowany i dlaczego, zamyka otwarte PR-y z podziękowaniem, wyłącza działające wdrożenie (i usuwa jego sekrety), zmienia status w [PROJEKTY.md](PROJEKTY.md) na *archiwum*, a właściciel archiwizuje repo.
 
 > [!NOTE]
 > **Nie usuwamy repozytoriów.** Zarchiwizowane repo jest tylko do odczytu, ale kod zostaje i można je w każdej chwili odarchiwizować, jeśli ktoś z młodszego rocznika chce do niego wrócić. Usunąć repo można tylko wtedy, gdy zawiera dane, których nie wolno publikować, i nie da się tego naprawić inaczej.
@@ -91,4 +93,5 @@ Ten dokument zmienia się przez pull request w repozytorium `.github`, po 7 dnia
 - **Becoming a maintainer:** about 3 merged PRs or equivalent work, at least a month of activity, a nomination in Discussions, 7 days without objection.
 - **Graduation handover:** there are always at least 2 owners, one of whom is not graduating that year, ideally a teacher. Every project has a maintainer who is not in the final year. Successors are named by January, given access by March; external accounts (hosting, domains, API keys) are moved off graduating students' personal accounts by April. Access is reviewed every September.
 - **Decisions:** maintainers decide day-to-day; bigger changes go through Discussions with 7 days of lazy consensus; owners settle disputes by majority.
+- **New projects:** proposed in Discussions (category *Nowy projekt*), 7 days for objections; the full process and checklist are in [NOWY-PROJEKT.md](NOWY-PROJEKT.md), and every project's status is in [PROJEKTY.md](PROJEKTY.md).
 - **Archiving:** after 12 months without merged PRs and no maintainer, or when replaced or no longer used; 14 days notice in Discussions. We archive, we do not delete.
