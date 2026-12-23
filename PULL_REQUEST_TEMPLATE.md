@@ -28,6 +28,7 @@ Closes #
 - [ ] jeśli zmieniam bazę danych, dodałem migrację
 - [ ] zaktualizowałem dokumentację, jeśli zmiana jej dotyczy
 - [ ] jeśli część kodu napisało AI: przeczytałem każdą linijkę, sprawdziłem, że działa, i skomentowałem to, co nie jest oczywiste
+- [ ] albo: jestem opiekunem tego projektu, PR spełnia wszystkie punkty „Ścieżki dla opiekunów” z CONTRIBUTING, a w opisie jest, czego nikt nie przeczytał i nie sprawdził
 
 ## Dla recenzenta
 

@@ -227,6 +227,8 @@ Możesz używać AI (Claude, Copilot, ChatGPT, co tam masz). Sami z niego korzys
 > - **rozumiesz go**: jak reviewer zapyta „czemu tak?”, odpowiadasz ty, a nie „bo AI tak napisało”,
 > - **jest mały**: jeden PR, jedna rzecz.
 >
+> Opiekun w swoim projekcie może zamiast czytania każdej linijki pójść [ścieżką dla opiekunów](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/main/CONTRIBUTING.md): testy, osobne review i jasny opis tego, czego nie sprawdzono.
+>
 > Kompletny slop zamykamy bez review: setki linijek wklejonych bez czytania, wymyślone funkcje i API, martwy kod, komentarze typu `// tu dodaj logikę`.
 
 ## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/pytania.svg" width="30" height="30" alt="">&nbsp;Pytania i pomysły
@@ -257,7 +259,7 @@ Organizację prowadzą uczniowie (z pomocą nauczycieli). Nie jest to oficjalny 
 
 Górka Dev is a student-run group at a technical high school in Rabka, Poland. We build software for our own school: a single sign-on provider (gorkaapi), a GeoGuessr-style game on 360° photos of the building, a song request system for the school radio, a hallway kiosk newsletter, and soon a school marketplace. Everything is open source so younger students can keep the projects alive after we graduate.
 
-The code and docs are mostly in Polish, but issues and pull requests in English are welcome. AI-assisted code is fine as long as you have read it, tested it, commented it well and can explain it; unreviewed AI slop gets closed. Start with a `good first issue` and say hi in [Discussions](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions).
+The code and docs are mostly in Polish, but issues and pull requests in English are welcome. AI-assisted code is fine as long as you have read it, tested it, commented it well and can explain it (maintainers have a separate path in CONTRIBUTING); unreviewed AI slop gets closed. Start with a `good first issue` and say hi in [Discussions](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions).
 
 <br>
 
