@@ -162,6 +162,28 @@ Status, opiekunowie i to, gdzie przyda się pomoc: [PROJEKTY.md](https://github.
 </td>
 <td width="50%" valign="top">
 
+<a href="https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkaadmin"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/logos/gorkaadmin.svg" alt="gorkaadmin" height="64"></a>
+
+<h3><a href="https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkaadmin">gorkaadmin</a> <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/status/w-budowie.svg" alt="w budowie" height="24"></h3>
+
+<p>Bot na serwery Discorda Górka Dev: prywatne tickety z panelu, moderacja z historią spraw i konfiguracja serwera jedną komendą. Pierwsza wersja czeka na testy, więc to dobry moment, żeby dołączyć i mieć wpływ na to, co będzie umiał.</p>
+
+<p>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/discord.js-5865F2?style=flat-square&logo=discorddotjs&logoColor=white" alt="discord.js">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+</p>
+
+<p><sub><b>AUTORZY</b></sub><br>
+<a href="https://github.com/ReimaginedPixel"><img src="https://avatars.githubusercontent.com/ReimaginedPixel?s=80" alt="ReimaginedPixel" title="ReimaginedPixel" width="40" height="40"></a>
+<a href="https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/CONTRIBUTING.md"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/people/ty.svg" alt="Tu możesz być ty" title="Tu możesz być ty" width="40" height="40"></a>
+</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions"><img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/people/ty.svg" alt="Twój projekt" height="64"></a>
 
 <h3>Twój projekt?</h3>
@@ -185,7 +207,7 @@ Status, opiekunowie i to, gdzie przyda się pomoc: [PROJEKTY.md](https://github.
 <tr>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/ReimaginedPixel"><img src="https://avatars.githubusercontent.com/ReimaginedPixel?s=160" alt="ReimaginedPixel" width="80" height="80"><br><b>ReimaginedPixel</b></a><br>
-<sub>gorkaapi · GórkaGuesser<br>Gazetka · gorkasklep</sub>
+<sub>gorkaapi · GórkaGuesser<br>Gazetka · gorkasklep<br>gorkaadmin</sub>
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/daniel-kub"><img src="https://avatars.githubusercontent.com/daniel-kub?s=160" alt="daniel-kub" width="80" height="80"><br><b>daniel-kub</b></a><br>
