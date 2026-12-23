@@ -3,7 +3,7 @@
 Wszystkie projekty organizacji w jednym miejscu: co działa, co się buduje, kto się tym opiekuje i gdzie przyda się pomoc. Jak dodać nowy projekt albo przenieść tu swój, opisuje [NOWY-PROJEKT.md](NOWY-PROJEKT.md).
 
 > [!NOTE]
-> **Stan na 19 grudnia 2026.** Zmienił się status twojego projektu? Popraw tę stronę i kartę projektu w `profile/README.md` w jednym PR-ze do repo `.github`.
+> **Stan na 23 grudnia 2026.** Zmienił się status twojego projektu? Popraw tę stronę i kartę projektu w `profile/README.md` w jednym PR-ze do repo `.github`.
 
 *English summary at the bottom.*
 
@@ -16,6 +16,7 @@ Wszystkie projekty organizacji w jednym miejscu: co działa, co się buduje, kto
 | [Radio Górka](#radio-górka) | <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/status/dziala.svg" alt="działa" height="22"> | prośby muzyczne do szkolnego radia przez kod QR | [radiogorka.pl](https://radiogorka.pl) · [repo](https://github.com/daniel-kub/radio-gorka-v2) | [@daniel-kub](https://github.com/daniel-kub) |
 | [Gazetka Elektroniczna](#gazetka-elektroniczna) | <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/status/dziala.svg" alt="działa" height="22"> | ekran na korytarz: licznik do dzwonka, aktualności, pogoda | [podgląd](https://gorka-dev-szkola-im-ks-prof-tischnera.github.io/GorkaGazetkaElektroniczna/) · [repo](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/GorkaGazetkaElektroniczna) | [@ReimaginedPixel](https://github.com/ReimaginedPixel) |
 | [gorkasklep](#gorkasklep) | <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/status/w-budowie.svg" alt="w budowie" height="22"> | szkolne ogłoszenia: kupię, sprzedam, oddam, usługi | [repo](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkasklep) | [@daniel-kub](https://github.com/daniel-kub), [@ReimaginedPixel](https://github.com/ReimaginedPixel) |
+| [gorkaadmin](#gorkaadmin) | <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/status/w-budowie.svg" alt="w budowie" height="22"> | bot na Discorda: tickety, moderacja i administracja serwerem | [repo](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkaadmin) | [@ReimaginedPixel](https://github.com/ReimaginedPixel), [@daniel-kub](https://github.com/daniel-kub) |
 
 ## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/zegar.svg" width="28" height="28" alt="">&nbsp;Statusy
 
@@ -78,6 +79,15 @@ Projekt bez opiekuna spoza klasy maturalnej dostaje dodatkowo przypięte issue �
 - **Stack:** Expo i React Native (Android, iOS, web), backend FastAPI.
 - **Gdzie się przydasz:** projekt ekranów, moderacja ogłoszeń, testy na Androidzie i iOS.
 
+### gorkaadmin
+
+<img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/status/w-budowie.svg" alt="w budowie" height="22">
+
+- **Co to jest:** bot na serwery Discorda Górka Dev. Prywatne tickety z panelu, moderacja z numerowanymi sprawami i historią, konfiguracja serwera jedną komendą.
+- **Teraz:** pierwsza wersja czeka na review i testy na serwerze testowym. Uczniowie jeszcze z niej nie korzystają.
+- **Stack:** TypeScript, discord.js, SQLite. Hosting: jeszcze nie ma, plan to Railway.
+- **Gdzie się przydasz:** testy na serwerze testowym, teksty bota, pomysły na kategorie ticketów.
+
 ## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/ksiazka.svg" width="28" height="28" alt="">&nbsp;Repozytoria pomocnicze
 
 | Repo | Do czego |
@@ -90,12 +100,13 @@ Projekt bez opiekuna spoza klasy maturalnej dostaje dodatkowo przypięte issue �
 
 ## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/english.svg" width="28" height="28" alt="">&nbsp;English summary
 
-Status of every Górka Dev project as of 19 December 2026:
+Status of every Górka Dev project as of 23 December 2026:
 
 - **GorkaAPI** (live): the school's OAuth 2.0 / OpenID Connect sign-in at gorkaapi.pl, used by GórkaGuesser and Radio Górka.
 - **GórkaGuesser** (on a break): GeoGuessr on 360° photos of our school. Season 3.0 starts on 1 January 2027; the public repository has a cleaned history, the old one is a private archive.
 - **Radio Górka** (live): song requests for the school radio, still in daniel-kub's account.
 - **Gazetka Elektroniczna** (live): hallway kiosk with a lesson timer, school news, social media and weather; browser preview on GitHub Pages.
 - **gorkasklep** (in development): a school marketplace app built with Expo, backend in FastAPI.
+- **gorkaadmin** (in development): a Discord bot for support tickets, moderation and server administration, written in TypeScript.
 
 Statuses: planned, in development, beta, live, on a break (always with a return date), archived. Maintainers update this page and the org profile card in one pull request whenever a status changes.

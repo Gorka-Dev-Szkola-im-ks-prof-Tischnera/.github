@@ -145,6 +145,7 @@ Każdy projekt ma swoje wymagania i instrukcję:
 | [radio-gorka-v2](https://github.com/daniel-kub/radio-gorka-v2) | `CONTRIBUTING.md`, `README.md` | Python 3.10+, Node 18+, MySQL albo MariaDB |
 | [GorkaGazetkaElektroniczna](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/GorkaGazetkaElektroniczna) | `CONTRIBUTING.md`, `README.md` | Node 20+, Electron. Sam podgląd w przeglądarce: `npm run dev:web` |
 | [gorkasklep](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkasklep) | `README.md` | Node 20+, Expo: `npm install`, potem `npm start` (Android, iOS albo web) |
+| [gorkaadmin](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/gorkaadmin) | `CONTRIBUTING.md`, `README.md` | Node 22 (`.nvmrc`). Testy działają bez bota, do uruchomienia na żywo potrzebujesz własnego bota testowego. Baza to plik SQLite, nic nie instalujesz |
 
 Jeśli instrukcja w repo jest nieaktualna albo coś nie działa, to też jest błąd. Zgłoś go albo popraw, PR z `docs:` jest bardzo mile widziany.
 
