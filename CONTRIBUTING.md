@@ -116,11 +116,22 @@ Zasady review:
 
 > [!IMPORTANT]
 > **Narzędzia AI** (Copilot, Claude, ChatGPT itp.) są dozwolone, ale to ty odpowiadasz za PR. Kod z AI przyjmujemy tylko wtedy, gdy:
-> - **jest sprawdzony**: przeczytałeś każdą linijkę, odpaliłeś to u siebie i działa,
+> - **jest sprawdzony**: przeczytałeś każdą linijkę, odpaliłeś to u siebie i działa (opiekun w swoim projekcie może zamiast tego pójść ścieżką opisaną niżej),
 > - **jest dobrze skomentowany**: tam, gdzie coś nie jest oczywiste, komentarz mówi *dlaczego* tak,
 > - **rozumiesz go**: na pytanie „czemu tak?” odpowiadasz ty, a nie „bo AI tak napisało”.
 >
 > Jeśli spora część kodu jest wygenerowana, napisz to w opisie PR-a, żeby recenzent wiedział, na co patrzeć uważniej. Kompletny slop (setki linijek wklejonych bez czytania, wymyślone API, martwy kod, komentarze typu `// tu dodaj logikę`) zamykamy bez review.
+
+**Ścieżka dla opiekunów.** Opiekun projektu nie musi czytać każdej linijki kodu z AI w swoim projekcie, jeśli PR spełnia wszystkie punkty:
+
+- AI pracowało według zasad repo (`AGENTS.md`, `CLAUDE.md` albo `CONTRIBUTING.md`), a PR robi jedną rzecz,
+- testy, lint i sprawdzanie typów przechodzą na kodzie połączonym z aktualną gałęzią domyślną, a wyniki są w opisie PR-a,
+- poprawka błędu ma test, który bez niej nie przechodzi,
+- opis mówi wprost, że kod napisało AI, czego nikt nie przeczytał i czego nie sprawdzono,
+- przy logowaniu, uprawnieniach, danych uczniów i migracjach bazy ktoś zrobił osobne review całej zmiany: człowiek albo AI w nowej sesji, a jego wynik jest w PR-ze,
+- opiekun wie, co zmiana robi i jak ją cofnąć, i bierze za nią odpowiedzialność.
+
+Nie zaznaczaj, że coś przeczytałeś, jeśli tego nie zrobiłeś. Ta ścieżka nie zastępuje zatwierdzenia PR-a ani zielonego CI.
 
 ## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/zakaz.svg" width="28" height="28" alt="">&nbsp;Czego nie wrzucamy do repo
 
@@ -157,6 +168,6 @@ Jeśli instrukcja w repo jest nieaktualna albo coś nie działa, to też jest b�
 - Fork, branch as `type/short-description`, open a PR against the default branch (`main` or `master`).
 - Commits follow simplified Conventional Commits: `feat:`, `fix:`, `docs:`, `style:`, `refactor:`, `test:`, `chore:`. Polish or English, just be consistent within a PR.
 - Every PR needs 1 approval from a project maintainer (see `CODEOWNERS`) and passing CI. We squash-merge.
-- AI tools are fine, but you must read, test and understand everything you submit, and comment the parts that are not obvious. Unreviewed AI slop gets closed.
+- AI tools are fine, but you must read, test and understand everything you submit, and comment the parts that are not obvious. Maintainers may skip the line by line read in their own project if the PR meets every point of the maintainer path (*Ścieżka dla opiekunów*) above. Unreviewed AI slop gets closed.
 - Never commit `.env` files, keys, or real student data. If you do by accident, tell a maintainer right away so the secret can be rotated.
 - How to run each project is in that repo's own `CONTRIBUTING.md` or `README.md`.
